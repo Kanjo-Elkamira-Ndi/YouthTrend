@@ -307,7 +307,7 @@ VITE_API_BASE_URL=http://localhost:4000/api/v1
 See the full [SRS document](docs/YouthTrend_SRS.docx) for detailed requirements and success criteria per phase.
 
 ---
-
+My name is Nnena Oranyia, i am in SWE South and here is my pull request.
 ## Contributing
 
 YouthTrend is currently in active early development. Contributions are not open to the public yet.
